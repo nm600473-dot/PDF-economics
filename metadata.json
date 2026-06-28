@@ -1,0 +1,8 @@
+{
+  "name": "Interactive Grade 10 Economics",
+  "description": "An interactive digital study companion for the Ethiopian Grade 10 Economics Student Textbook with simulations, calculators, quizzes, and Google Docs study guide export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
